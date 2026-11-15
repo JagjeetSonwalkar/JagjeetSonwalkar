@@ -6,12 +6,12 @@ I'm an aspiring **Data Analyst** with a background in Computer Science and Engin
 
 I focus on data cleaning, exploratory data analysis (EDA), data visualization, SQL querying, and dashboard development to identify patterns, uncover trends, and support data-driven decision-making.
 
-- 🔍 Interested in Data Analytics, Data Science, and Machine Learning.
-- 🐍 Working with Python and its data analysis libraries.
-- 📊 Developing interactive dashboards and reports using Power BI.
-- 🗄️ Analyzing structured data using SQL and MySQL.
-- 📈 Exploring data visualization and statistical analysis.
-- 🎯 Focused on solving real-world problems through data.
+- 🔍 Interested in Data Analytics, Data Science, and Machine Learning
+- 🐍 Working with Python and its data analysis libraries
+- 📊 Developing interactive dashboards and reports using Power BI
+- 🗄️ Analyzing structured data using SQL and MySQL
+- 📈 Exploring data visualization, statistical analysis, and A/B testing
+- 🎯 Focused on solving real-world problems through data
 
 ## 🛠️ Technical Skills
 
@@ -19,7 +19,7 @@ I focus on data cleaning, exploratory data analysis (EDA), data visualization, S
 - Python
 
 **Python Libraries**
-- Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+- Pandas, NumPy, SciPy, Matplotlib, Seaborn, Scikit-learn
 
 **Databases**
 - SQL, MySQL
@@ -28,7 +28,7 @@ I focus on data cleaning, exploratory data analysis (EDA), data visualization, S
 - Data Cleaning and Preprocessing
 - Exploratory Data Analysis (EDA)
 - Data Manipulation
-- Statistical Analysis
+- Statistical Analysis (Hypothesis Testing, Confidence Intervals, A/B Testing)
 - KPI Analysis
 
 **Data Visualization & Business Intelligence**
@@ -52,7 +52,7 @@ I focus on data cleaning, exploratory data analysis (EDA), data visualization, S
 
 **Bachelor of Technology (B.Tech) in Computer Science and Engineering**  
 MIT College of Railway Engineering and Research, Barshi  
-CGPA: **8.5/10.0** | Graduated: June 2025
+CGPA: **8.5/10.0** | Graduated: July 2025
 
 ## 🎯 Career Objective
 
