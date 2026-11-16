@@ -1,71 +1,38 @@
-# Hi, I'm Jagjeet Sonwalkar 👋
+# I turn messy data into answers people can act on. 📊
 
-### Data Analyst | Python | SQL | Excel | Power BI | Tableau
+Hi, I'm **Jagjeet** — a Data Analyst based in Pune (B.Tech CSE, CGPA 8.5) who learns by grabbing a real dataset and not stopping until it says something useful.
 
-I'm an aspiring **Data Analyst** with a background in Computer Science and Engineering and a strong interest in transforming raw data into meaningful insights.
+## What I've found lately
 
-I focus on data cleaning, exploratory data analysis (EDA), data visualization, SQL querying, and dashboard development to identify patterns, uncover trends, and support data-driven decision-making.
+**✈️ 5.8M+ flight records → one dashboard**
+I designed a normalized MySQL schema, fixed the messy import, and used CTEs and window functions to dig out the story: 17.59% of flights are delayed, Spirit is the worst-performing airline, Thursday is the worst day to fly and Saturday the best. Then I turned it into an interactive Power BI dashboard with DAX.
+👉 [US Airline Flight Delay Analysis](https://github.com/JagjeetSonwalkar/US-Airline-Flight-Delay-Analysis)
 
-- 🔍 Interested in Data Analytics, Data Science, and Machine Learning
-- 🐍 Working with Python and its data analysis libraries
-- 📊 Developing interactive dashboards and reports using Power BI
-- 🗄️ Analyzing structured data using SQL and MySQL
-- 📈 Exploring data visualization, statistical analysis, and A/B testing
-- 🎯 Focused on solving real-world problems through data
+**🚖 103,024 cab bookings → why rides fail**
+28.08% of bookings were cancelled, and driver-side problems outweigh customer cancellations. Autos also average ~10 km vs ~25 km for every other vehicle type, which makes them a separate short-trip market.
+👉 [CabFlow Analytics](https://github.com/JagjeetSonwalkar/CabFlow_Analytics)
 
-## 🛠️ Technical Skills
+**🤖 Churn prediction, with the honest numbers**
+A scikit-learn Random Forest pipeline on telecom data: 78.35% test accuracy, 75.03% macro F1. I documented the train/test gap and my next fixes (class imbalance, threshold tuning) instead of hiding them.
+👉 [Customer Churn Prediction](https://github.com/JagjeetSonwalkar/customer-churn-prediction)
 
-**Programming**
-- Python
+Also in the lab: IPL season-by-season EDA, Superstore sales EDA, and a Python + MySQL + Streamlit library system.
 
-**Python Libraries**
-- Pandas, NumPy, SciPy, Matplotlib, Seaborn, Scikit-learn
+## How I work
 
-**Databases**
-- SQL, MySQL
+- Start with the business question, not the chart
+- SQL for the heavy lifting, Python for exploring, Power BI for the story
+- Document it so the next person can reproduce it
 
-**Data Analysis**
-- Data Cleaning and Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Manipulation
-- Statistical Analysis (Hypothesis Testing, Confidence Intervals, A/B Testing)
-- KPI Analysis
+## Toolkit
 
-**Data Visualization & Business Intelligence**
-- Microsoft Power BI
-- DAX
-- Tableau
-- Microsoft Excel
-- Dashboard Development and Reporting
+`SQL (MySQL)` · `Python (Pandas, NumPy, Matplotlib, Seaborn, scikit-learn)` · `Power BI + DAX` · `Excel` · `Git`
 
-**Machine Learning**
-- Supervised and Unsupervised Learning
-- Regression and Classification
-- Clustering
-- Feature Engineering
-- Model Evaluation
+## Let's talk
 
-**Development Tools**
-- Git, GitHub, Jupyter Notebook, VS Code
+I'm looking for a Data Analyst role where I can own a dashboard from raw data to decision.
 
-## 🎓 Education
+📩 jagjeet.sonwalkar25x@gmail.com
+💼 [linkedin.com/in/jagjeetsonwalkar](https://linkedin.com/in/jagjeetsonwalkar)
 
-**Bachelor of Technology (B.Tech) in Computer Science and Engineering**  
-MIT College of Railway Engineering and Research, Barshi  
-CGPA: **8.5/10.0** | Graduated: July 2025
-
-## 🎯 Career Objective
-
-Seeking an entry-level opportunity in **Data Analytics, Python Development, Data Science, or Machine Learning** where I can apply my technical knowledge, analytical thinking, and problem-solving skills to address real-world challenges and contribute to organizational growth.
-
-I am committed to continuous learning, improving my technical expertise, and developing practical solutions using data and technology.
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [linkedin.com/in/jagjeetsonwalkar](https://linkedin.com/in/jagjeetsonwalkar)
-- **GitHub:** [github.com/JagjeetSonwalkar](https://github.com/JagjeetSonwalkar)
-- **Email:** jagjeet.sonwalkar25x@gmail.com
-
----
-
-⭐ *Thanks for visiting my profile! Feel free to connect with me.*
+Got a messy dataset and a question? Send it my way.
