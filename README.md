@@ -43,7 +43,6 @@ I enjoy working with data to discover meaningful patterns, answer business quest
 
 - **LinkedIn:** https://www.linkedin.com/in/jagjeetsonwalkar
 - **Email:** jagjeet.sonwalkar25x@gmail.com
-- **GitHub:** https://github.com/JagjeetSonwalkar
 
 ---
 
