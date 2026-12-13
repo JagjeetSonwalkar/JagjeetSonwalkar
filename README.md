@@ -1,87 +1,130 @@
-# Jagjeet Sonwalkar
+<div align="center">
 
-**Data Analytics · Machine Learning · Python · Java**
+# Hi, I'm Jagjeet Sonwalkar 👋
 
-I build dashboards, data analysis studies, machine learning models and software applications. My work runs from cleaning raw data and writing SQL to building Power BI reports, training models and developing working tools.
+**Data Analyst · Machine Learning · Deep Learning · Computer Vision**
 
-## At a Glance
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jagjeetsonwalkar)
+[![Email](https://img.shields.io/badge/Email-Write_to_me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jagjeet.sonwalkar25x@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/JagjeetSonwalkar)
 
-| Area of work | Projects |
-|---|:---:|
-| Data Analytics & Business Intelligence | 6 |
-| Machine Learning | 3 |
-| Python Applications & Automation | 5 |
-| Java Applications | 4 |
-| **Total** | **18** |
+</div>
 
-## My Work
+## 🙋 About Me
+
+I'm a Data Analyst with internship experience at **NexGen Analytix**, skilled in turning raw data into clear, actionable insights. I enjoy starting with a business question and working backwards to a meaningful answer.
+
+- 💼 Data Science & Analytics Intern, NexGen Analytix (June–September 2026)
+- 🔍 Interested in customer behaviour, financial analytics and business performance
+- 🎯 Open to Data Analyst, Data Science and Machine Learning opportunities
+- 📍 Pune, Maharashtra, India
+
+## 📌 Portfolio at a Glance
+
+**18 projects across 4 areas**
+
+| Area | Projects | Share of 18 projects |
+|---|:---:|---|
+| Data Analytics & Business Intelligence | 6 | `███████░░░░░░░░░░░░░` 33% |
+| Python Applications & Automation | 5 | `██████░░░░░░░░░░░░░░` 28% |
+| Java Applications | 4 | `████░░░░░░░░░░░░░░░░` 22% |
+| Machine Learning | 3 | `███░░░░░░░░░░░░░░░░░` 17% |
+
+## 🚀 Featured Work
 
 ### 📊 Data Analytics & Business Intelligence
-[View repository](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects)
-
-| Project | Domain | What I did | Tools |
-|---|---|---|---|
-| US Airline Flight Delay Analysis | Aviation | Analysed 5.8M+ flights; found a 17.59% delay rate and 1.54% cancellation rate | MySQL, Power BI, DAX |
-| CabFlow Analytics | Ride-hailing | Built a 5-page dashboard on 103,024 bookings covering revenue, cancellations and ratings | Power BI, DAX, Excel |
-| IPL EDA: What Decides a Match? | Sports | Studied 1,212 matches (2008–2026) across toss, scoring, phases, venues and players | Python, pandas, Seaborn, Power BI |
-| Superstore Sales EDA | Retail | Cleaned and analysed 9,994 order rows for sales, profit, loss-making orders and outliers | Python, pandas, ydata-profiling |
-| Healthcare Management Dashboard | Healthcare | Reported patients, departments, staff, bed occupancy and treatment cost | Power BI, Power Query, DAX |
-| Insurance Analysis Dashboard | Insurance | Analysed policies, premiums, coverage and claims with a record-level view | Power BI, Power Query, DAX |
+| Project | Highlights | Tools |
+|---|---|---|
+| [US Airline Flight Delay Analysis](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects/tree/main/US-Airline-Flight-Delay-Analysis) | End-to-end analysis of 5.8M+ flights with an interactive dashboard | MySQL, Power BI, DAX |
+| [CabFlow Analytics](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects/tree/main/CabFlow_Analytics) | 5-page dashboard on 103,024 ride bookings | Power BI, DAX, Excel |
+| [IPL EDA](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects/tree/main/IPL-EDA) | What decides a match, across 1,212 matches | Python, pandas, Seaborn, Power BI |
+| [Superstore Sales EDA](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects/tree/main/EDA_on_Superstore_Sales_Data) | Sales and profit insights from 9,994 order rows | Python, pandas, ydata-profiling |
+| [Healthcare Management](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects/tree/main/Healthcare_Management) | Patient, department and bed occupancy KPIs | Power BI, DAX |
+| [Insurance Analysis](https://github.com/JagjeetSonwalkar/Data-Analytics-Projects/tree/main/Insurance_Analysis) | Premium, coverage and claim insights | Power BI, DAX |
 
 ### 🤖 Machine Learning
-[View repository](https://github.com/JagjeetSonwalkar/Machine-Learning-Projects)
-
-| Project | Domain | What I did | Techniques |
-|---|---|---|---|
-| Customer Churn Prediction | Telecom | Built an end-to-end pipeline with a command-line predictor; 78.4% test accuracy, 0.75 macro F1 | Random Forest, scikit-learn Pipeline, imputation, encoding |
-| Customer Segmentation | Banking / Marketing | Grouped 8,950 credit card customers into 8 behaviour segments | K-Means, elbow method, feature scaling |
-| Loan Repayment Prediction | Lending | Compared tree and ensemble models on 9,578 loans and assessed the effect of class imbalance | Decision Tree, Bagging, AdaBoost, Random Forest, Gradient Boosting, GridSearchCV |
+| Project | Highlights | Techniques |
+|---|---|---|
+| [Customer Churn Prediction](https://github.com/JagjeetSonwalkar/Machine-Learning-Projects/tree/main/customer-churn-prediction) | End-to-end pipeline with a command-line predictor, 78.4% test accuracy | Random Forest, scikit-learn Pipeline |
+| [Customer Segmentation](https://github.com/JagjeetSonwalkar/Machine-Learning-Projects/tree/main/Customer%20Segmentation) | 8 customer segments from 8,950 card holders | K-Means, elbow method |
+| [Loan Repayment Prediction](https://github.com/JagjeetSonwalkar/Machine-Learning-Projects/tree/main/Loan%20Repayment%20Prediction) | 5 models compared on 9,578 loans | Ensemble learning, GridSearchCV |
 
 ### 🐍 Python Applications & Automation
-[View repository](https://github.com/JagjeetSonwalkar/Python-Projects)
-
-| Project | What it does | Techniques |
+| Project | Highlights | Techniques |
 |---|---|---|
-| Library Management System | Manages books, members, issues, returns and overdue reports | Streamlit, MySQL, stored procedures, indexing |
-| SwiftTravel Bus Reservation | Handles seat booking, age-based fares, cancellations and a waiting list | Queues, date handling, CSV storage, input validation |
-| Quick-Pack | Packs folders into one file with optional encryption and compression | AES-256, PBKDF2, zlib, binary file format |
-| Smart-Chat | Two-way terminal chat between client and server | TCP sockets, multithreading |
-| File-Organizer | Sorts files into folders by type | File system automation, command-line arguments |
+| [Library Management System](https://github.com/JagjeetSonwalkar/Python-Projects/tree/main/library-management-system) | Books, members, issue and return tracking with a dashboard | Streamlit, MySQL, stored procedures |
+| [SwiftTravel Bus Reservation](https://github.com/JagjeetSonwalkar/Python-Projects/tree/main/SwiftTravel-Bus-Reservation-System) | Seat booking, age-based fares and automatic waiting list | Queues, CSV storage, validation |
+| [Quick-Pack](https://github.com/JagjeetSonwalkar/Python-Projects/tree/main/Quick-Pack) | Secure folder packing with compression | AES-256, PBKDF2, zlib |
+| [Smart-Chat](https://github.com/JagjeetSonwalkar/Python-Projects/tree/main/Smart-Chat) | Two-way terminal chat | TCP sockets, multithreading |
+| [File-Organizer](https://github.com/JagjeetSonwalkar/Python-Projects/tree/main/File-Organizer) | Automatic file sorting by type | File system automation |
 
 ### ☕ Java Applications
-[View repository](https://github.com/JagjeetSonwalkar/Java-Projects)
-
-| Project | What it does | Techniques |
+| Project | Highlights | Techniques |
 |---|---|---|
-| Console Mini DBMS | In-memory employee records with 13 operations | OOP, Collections |
-| Chat Messenger | Client–server chat application | Socket programming, I/O streams |
-| File Packer & Unpacker | Combines files into one archive and restores them | Byte streams, custom file headers |
-| Calculator | Desktop calculator with a graphical interface | AWT, event handling |
+| [Console Mini DBMS](https://github.com/JagjeetSonwalkar/Java-Projects/tree/main/CDM) | Employee records with 13 operations | OOP, Collections |
+| [Chat Messenger](https://github.com/JagjeetSonwalkar/Java-Projects/tree/main/Chat%20messenger) | Client–server messaging | Sockets, I/O streams |
+| [File Packer & Unpacker](https://github.com/JagjeetSonwalkar/Java-Projects/tree/main/FPU) | Archives files and restores them | Byte streams, file headers |
+| [Calculator](https://github.com/JagjeetSonwalkar/Java-Projects/tree/main/Calculator) | Desktop calculator with a graphical interface | AWT, event handling |
 
-## Technologies
+## 🛠️ Tools Used Across My Projects
 
-| Category | Tools |
+| Tool | Projects | Share of 18 projects |
+|---|:---:|---|
+| Python | 10 | `███████████░░░░░░░░░` 56% |
+| pandas | 6 | `███████░░░░░░░░░░░░░` 33% |
+| Power BI | 5 | `██████░░░░░░░░░░░░░░` 28% |
+| Matplotlib & Seaborn | 5 | `██████░░░░░░░░░░░░░░` 28% |
+| Java | 4 | `████░░░░░░░░░░░░░░░░` 22% |
+| NumPy | 4 | `████░░░░░░░░░░░░░░░░` 22% |
+| DAX | 4 | `████░░░░░░░░░░░░░░░░` 22% |
+| Excel / CSV data | 4 | `████░░░░░░░░░░░░░░░░` 22% |
+| scikit-learn | 3 | `███░░░░░░░░░░░░░░░░░` 17% |
+| MySQL | 2 | `██░░░░░░░░░░░░░░░░░░` 11% |
+| Streamlit | 1 | `█░░░░░░░░░░░░░░░░░░░` 6% |
+
+## 🧠 Techniques Used Across My Projects
+
+| Technique | Projects | Share of 18 projects |
+|---|:---:|---|
+| Data cleaning & preparation | 9 | `██████████░░░░░░░░░░` 50% |
+| Data visualisation | 9 | `██████████░░░░░░░░░░` 50% |
+| Exploratory data analysis | 5 | `██████░░░░░░░░░░░░░░` 28% |
+| File handling & storage | 4 | `████░░░░░░░░░░░░░░░░` 22% |
+| Machine learning modelling | 3 | `███░░░░░░░░░░░░░░░░░` 17% |
+| SQL & database work | 2 | `██░░░░░░░░░░░░░░░░░░` 11% |
+| Socket programming | 2 | `██░░░░░░░░░░░░░░░░░░` 11% |
+| Graphical interfaces | 2 | `██░░░░░░░░░░░░░░░░░░` 11% |
+| Encryption | 1 | `█░░░░░░░░░░░░░░░░░░░` 6% |
+
+<sub>Percentages show how many of the 18 projects use each item. A project can use several.</sub>
+
+## 💡 My Skills
+
+| Category | Skills |
 |---|---|
-| Languages | Python, Java, SQL |
-| Data & Visualisation | pandas, NumPy, Matplotlib, Seaborn, Power BI, DAX, Power Query, Excel |
-| Machine Learning | scikit-learn, joblib |
-| Databases | MySQL |
-| Apps & Tools | Streamlit, Jupyter Notebook, Git, GitHub |
+| **Programming** | Python, Java, SQL |
+| **Libraries & Frameworks** | NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, XGBoost, PyTorch, OpenCV, BayesSearchCV |
+| **Data Analytics** | Data cleaning & preprocessing, EDA, data visualisation, SQL-based analysis |
+| **Statistics** | Descriptive & inferential statistics, hypothesis testing (Z-test, T-test), A/B testing |
+| **Machine Learning** | Regression, classification, clustering, ensemble learning, feature engineering, ML pipelines, hyperparameter optimisation |
+| **Deep Learning & Computer Vision** | ANN, CNN, RNN/LSTM, transfer learning, image processing, object detection |
+| **Database & BI** | MySQL, Power BI, Tableau, Microsoft Excel |
+| **AI-Assisted Development** | Claude Code, GitHub Copilot |
+| **Platforms** | Git, GitHub, Jupyter Notebook, VS Code, Google Colab |
+| **Professional** | Analytical thinking, problem solving, communication, attention to detail, teamwork |
 
-## Techniques
+## 📚 Continuous Learning
 
-- **Data:** cleaning, exploratory analysis, feature engineering, automated profiling
-- **SQL:** joins, aggregation, window functions, stored procedures, indexing, schema design
-- **Business Intelligence:** KPI design, DAX measures, interactive dashboards
-- **Machine Learning:** classification, clustering, ensemble methods, hyperparameter tuning, model evaluation
-- **Software:** object-oriented programming, socket programming, multithreading, encryption, file handling
+I document what I learn in my [Knowledge Hub](https://github.com/JagjeetSonwalkar/Knowledge_Hub): Python, data analysis, machine learning, Power BI and statistics.
 
-## Continuous Learning
+## 🤝 Let's Connect
 
-I document what I learn in my [Knowledge Hub](https://github.com/JagjeetSonwalkar/Knowledge_Hub): Python, data analysis, machine learning, Power BI, statistics with SciPy, Matplotlib and Seaborn.
+- 💼 **LinkedIn:** [linkedin.com/in/jagjeetsonwalkar](https://www.linkedin.com/in/jagjeetsonwalkar)
+- 📧 **Email:** [jagjeet.sonwalkar25x@gmail.com](mailto:jagjeet.sonwalkar25x@gmail.com)
+- 💻 **GitHub:** [github.com/JagjeetSonwalkar](https://github.com/JagjeetSonwalkar)
 
-## Connect
+<div align="center">
 
-- **LinkedIn:** [linkedin.com/in/jagjeetsonwalkar](https://www.linkedin.com/in/jagjeetsonwalkar)
-- **Email:** [jagjeet.sonwalkar25x@gmail.com](mailto:jagjeet.sonwalkar25x@gmail.com)
-- **GitHub:** [github.com/JagjeetSonwalkar](https://github.com/JagjeetSonwalkar)
+⭐ **From raw data to real insights. Thanks for visiting!**
+
+</div>
